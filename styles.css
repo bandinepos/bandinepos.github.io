@@ -80,6 +80,26 @@ a { color: inherit; text-decoration: none; }
 }
 .hero h1 { font-size: clamp(46px, 4.8vw, 64px); max-width: 540px; }
 .hero h1 em, .section-heading h2 em { color: var(--green); font-weight: 700; }
+.hero h1 .brand-control {
+  color: #16251f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.96em;
+  font-weight: 900;
+  letter-spacing: -2px;
+  white-space: nowrap;
+  text-transform: none;
+}
+.hero h1 .brand-control span {
+  color: #bb3525;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 900;
+}
+.hero h1 .control-word {
+  color: #11211d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: normal;
+  font-weight: 700;
+}
 .hero-text { max-width: 520px; color: var(--muted); line-height: 1.75; font-size: 17px; margin: 24px 0 28px; }
 .hero-actions { display: flex; align-items: center; gap: 22px; }
 .button {
