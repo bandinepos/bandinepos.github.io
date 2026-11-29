@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Bandine POS 80mm thermal printer package</title>
+  <desc id="desc">Illustration of a thermal receipt printer and POS invoice</desc>
+  <defs>
+    <linearGradient id="body" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#dfe8e3"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#11211d" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="420" rx="28" fill="#edf5ef"/>
+  <circle cx="510" cy="75" r="112" fill="#d8eee2"/>
+  <circle cx="510" cy="75" r="72" fill="#c3e4d1"/>
+  <g filter="url(#shadow)">
+    <rect x="85" y="150" width="430" height="172" rx="28" fill="url(#body)" stroke="#b9c9c1" stroke-width="4"/>
+    <rect x="126" y="112" width="348" height="98" rx="18" fill="#f9fbfa" stroke="#ccd7d2" stroke-width="4"/>
+    <rect x="165" y="130" width="270" height="18" rx="9" fill="#9baba3"/>
+    <rect x="300" y="205" width="150" height="18" rx="9" fill="#d3ddd8"/>
+    <circle cx="160" cy="255" r="11" fill="#18a067"/>
+    <circle cx="196" cy="255" r="11" fill="#11211d"/>
+    <rect x="415" y="238" width="62" height="34" rx="17" fill="#d7a84d"/>
+  </g>
+  <g transform="translate(360 24)">
+    <path d="M0 18h150v188H0z" fill="#fff" stroke="#bac8c1" stroke-width="4"/>
+    <path d="M0 18h150l-18 22H18z" fill="#18a067"/>
+    <text x="75" y="66" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#11211d">Bandine POS</text>
+    <line x1="24" y1="88" x2="126" y2="88" stroke="#b9c6c0" stroke-width="3"/>
+    <line x1="24" y1="112" x2="126" y2="112" stroke="#d7dfda" stroke-width="3"/>
+    <line x1="24" y1="136" x2="126" y2="136" stroke="#d7dfda" stroke-width="3"/>
+    <line x1="24" y1="160" x2="126" y2="160" stroke="#d7dfda" stroke-width="3"/>
+    <text x="126" y="184" text-anchor="end" font-family="Arial" font-size="20" font-weight="700" fill="#08734a">₹ 1,280</text>
+  </g>
+  <g transform="translate(58 326)">
+    <rect width="214" height="58" rx="29" fill="#11211d"/>
+    <text x="107" y="36" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#fff">80mm THERMAL</text>
+  </g>
+</svg>
